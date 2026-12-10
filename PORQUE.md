@@ -1,5 +1,7 @@
 # Por qué hicimos cada cosa, día a día
 
+> Nota: este registro se escribió durante el desarrollo con asistencia de Claude Code. Donde dice "el usuario" se refiere al autor del repositorio (Frey Enciso), quien definió el alcance, probó cada paso y tomó las decisiones.
+
 Esta no es una bitácora de cambios (eso es `BITACORA.md`: comandos, resultados, errores, tiempos). Esta es una bitácora **explicativa**, organizada por día del plan: por cada pieza de software que instalamos o cosa que construimos, qué problema resuelve, qué rol cumple dentro del pipeline completo, y qué va a hacer concretamente en este proyecto. Se añade una sección nueva por cada día, y dentro de cada día, una entrada por cada instalación o decisión importante.
 
 ---

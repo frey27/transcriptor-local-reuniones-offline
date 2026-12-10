@@ -1,6 +1,5 @@
-# Dependencias del proyecto, fijadas con versión exacta cuando se instalen.
-# Se va completando a medida que avanzamos (Día 1: ffmpeg no va aquí porque es un
-# binario externo, no un paquete de Python; se instala aparte).
+# Dependencias de Python fijadas con versión exacta, agrupadas por etapa del proyecto.
+# ffmpeg no va aquí: es un binario externo que se instala aparte (ver README).
 
 # Día 1: transcripción
 anyio==4.16.0
