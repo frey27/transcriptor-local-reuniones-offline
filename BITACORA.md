@@ -1,5 +1,7 @@
 # Bitácora
 
+> Nota: este registro se escribió durante el desarrollo con asistencia de Claude Code. Donde dice "el usuario" se refiere al autor del repositorio (Frey Enciso), quien definió el alcance, probó cada paso y tomó las decisiones.
+
 Registro de avance del proyecto. Solo se añade al final, nunca se reescribe lo anterior.
 
 Formato por entrada: fecha/hora, objetivo del paso, comandos ejecutados, resultado, errores y cómo se resolvieron, tiempos medidos, qué sigue.
