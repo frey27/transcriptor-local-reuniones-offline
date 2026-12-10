@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+
+# Audios de prueba (personales/con copyright) y salidas generadas — no son código del proyecto
+audios/
+salidas/
